@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h2{
+  color: white;
+}
+.design{
+    text-align: center;
+    padding-top: 300px;
+    padding-bottom: 410px;
+    background-color: darkseagreen;
+}
+.input{
+    margin-top: 20px;
+    padding: 12px 16px;
+    border-radius: 12px;
+}
+.btn{
+    padding: 10px 14px;
+    border-radius: 12px;
+    background-color: darkolivegreen;
+    color: white;
+}
+.up{
+    padding: 10px 12px;
+    border-radius: 12px;
+    color: white;
+    background-color: coral;
+}
+.edit{
+    margin-top: 10px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background-color: darkslategray;
+    color: white;
+}
+.delete{
+    margin-top: 10px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background-color: brown;
+    color: white;
+}
